@@ -1,0 +1,2199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formolac & Javi SAC - PediaSure | Nutrición Infantil</title>
+    <meta name="description" content="PediaSure - Fórmula nutricional completa para niños. Desarrollado por Formolac & Javi SAC.">
+    
+    <!-- Styles -->
+    <style>
+        :root {
+            --primary: #1e3a8a;
+            --primary-dark: #1e40af;
+            --secondary: #10b981;
+            --accent: #f59e0b;
+            --white: #ffffff;
+            --gray-50: #f9fafb;
+            --gray-100: #f3f4f6;
+            --gray-200: #e5e7eb;
+            --gray-600: #4b5563;
+            --gray-800: #1f2937;
+            --gray-900: #111827;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            font-family: inherit;
+            line-height: 1.6;
+            color: var(--gray-800);
+            background-color: var(--gray-50);
+        }
+
+        /* Hero Section */
+        .hero {
+            background-image: url('https://scontent.fpiu3-1.fna.fbcdn.net/v/t1.6435-9/123491216_680508845931236_2553244468631714311_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=109&ccb=1-7&_nc_sid=13d280&_nc_ohc=MZcCi69WJUYQ7kNvwFCNBGH&_nc_oc=AdrCEwA2mqQMD5bT1eQcl3eaBxa0pGBzV7y_-8bJ30a1h38ZYIrwI2yvpGGSnPhYZbA&_nc_zt=23&_nc_ht=scontent.fpiu3-1.fna&_nc_gid=qhFP731dD8ukNeARflnQWw&_nc_ss=7a3a8&oh=00_Af1bCQTDxKhnmXxcHe9Dm6Mcj1_Tlng_Ihr32uuC4rkwew&oe=69F6B3B3');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            min-height: 500px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(0, 50, 100, 0.7) 0%, rgba(0, 100, 150, 0.5) 50%, rgba(124, 58, 237, 0.4) 100%);
+            z-index: 1;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, transparent 20%, rgba(255,255,255,0.1) 21%, transparent 22%);
+            animation: shimmer 8s infinite linear;
+            z-index: 1;
+        }
+
+        @keyframes shimmer {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            color: var(--white);
+            padding: 2rem;
+            animation: fadeInUp 1.2s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero-content h1 {
+            font-size: 4.5rem;
+            font-weight: 900;
+            margin-bottom: 1.5rem;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            background: linear-gradient(135deg, #fbbf24, #f59e0b, #ffffff, #fbbf24);
+            background-size: 200% 200%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: gradientShift 2s ease-in-out infinite, neonFloat 2s ease-in-out infinite, glow 2s ease-in-out infinite;
+            transform: perspective(500px) rotateX(5deg);
+            filter: drop-shadow(0 0 15px rgba(251, 191, 36, 0.8)) drop-shadow(0 0 30px rgba(245, 158, 11, 0.6));
+            text-shadow: none;
+        }
+
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        @keyframes neonFloat {
+            0%, 100% { transform: perspective(500px) rotateX(5deg) translateY(0); }
+            50% { transform: perspective(500px) rotateX(5deg) translateY(-10px); }
+        }
+
+        @keyframes glow {
+            0%, 100% { filter: drop-shadow(0 0 10px rgba(0, 212, 255, 0.5)) drop-shadow(0 0 20px rgba(124, 58, 237, 0.3)); }
+            50% { filter: drop-shadow(0 0 20px rgba(0, 212, 255, 0.8)) drop-shadow(0 0 40px rgba(124, 58, 237, 0.6)); }
+        }
+
+        .hero-content p {
+            font-size: 1.5rem;
+            font-weight: 700;
+            text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.9);
+            background: linear-gradient(135deg, #ffffff, #fbbf24, #ffffff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: fadeInUp 1.2s ease-out, gradientShift 3s ease-in-out infinite;
+            letter-spacing: 1.5px;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            display: inline-block;
+        }
+
+        /* Floating Particles */
+        #particles-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+            overflow: hidden;
+        }
+
+        .particle {
+            position: absolute;
+            border-radius: 50%;
+            animation: float 15s infinite ease-in-out;
+            opacity: 0.6;
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0) translateX(0) rotate(0deg);
+            }
+            25% {
+                transform: translateY(-100px) translateX(50px) rotate(90deg);
+            }
+            50% {
+                transform: translateY(-50px) translateX(-30px) rotate(180deg);
+            }
+            75% {
+                transform: translateY(-150px) translateX(20px) rotate(270deg);
+            }
+        }
+
+        .particle:nth-child(1) { width: 20px; height: 20px; background: #1e3a8a; left: 10%; top: 80%; animation-delay: 0s; }
+        .particle:nth-child(2) { width: 15px; height: 15px; background: #10b981; left: 20%; top: 90%; animation-delay: 1s; }
+        .particle:nth-child(3) { width: 25px; height: 25px; background: #f59e0b; left: 30%; top: 85%; animation-delay: 2s; }
+        .particle:nth-child(4) { width: 18px; height: 18px; background: #1e40af; left: 40%; top: 95%; animation-delay: 3s; }
+        .particle:nth-child(5) { width: 22px; height: 22px; background: #10b981; left: 50%; top: 88%; animation-delay: 4s; }
+        .particle:nth-child(6) { width: 16px; height: 16px; background: #f59e0b; left: 60%; top: 92%; animation-delay: 5s; }
+        .particle:nth-child(7) { width: 24px; height: 24px; background: #1e3a8a; left: 70%; top: 86%; animation-delay: 6s; }
+        .particle:nth-child(8) { width: 14px; height: 14px; background: #10b981; left: 80%; top: 94%; animation-delay: 7s; }
+        .particle:nth-child(9) { width: 19px; height: 19px; background: #f59e0b; left: 90%; top: 89%; animation-delay: 8s; }
+        .particle:nth-child(10) { width: 21px; height: 21px; background: #1e40af; left: 15%; top: 91%; animation-delay: 9s; }
+
+        /* Header */
+        header {
+            background: var(--white);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-top {
+            background: var(--primary);
+            padding: 0.5rem 0;
+            font-size: 0.85rem;
+        }
+
+        .header-top-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .header-top a {
+            color: rgba(255, 255, 255, 0.9);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .header-top a:hover {
+            color: var(--white);
+        }
+
+        .header-top-links {
+            display: flex;
+            gap: 1.5rem;
+            align-items: center;
+        }
+
+        .header-top-links a {
+            display: flex;
+            align-items: center;
+            gap: 0.35rem;
+        }
+
+        .libro-reclamaciones {
+            background: #dc2626;
+            color: white;
+            padding: 0.25rem 0.75rem;
+            border-radius: 4px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 0.35rem;
+            transition: background 0.3s;
+        }
+
+        .libro-reclamaciones:hover {
+            background: #b91c1c;
+            color: white;
+        }
+
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .main-nav {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        .main-nav a {
+            text-decoration: none;
+            color: var(--gray-600);
+            font-weight: 500;
+            transition: color 0.3s;
+            position: relative;
+        }
+
+        .main-nav a:hover {
+            color: var(--primary);
+        }
+
+        .main-nav a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            transition: width 0.3s;
+        }
+
+        .main-nav a:hover::after {
+            width: 100%;
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .header-icon-btn {
+            background: none;
+            border: none;
+            color: var(--gray-600);
+            cursor: pointer;
+            padding: 0.5rem;
+            border-radius: 8px;
+            transition: background 0.3s, color 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+        }
+
+        .header-icon-btn:hover {
+            background: var(--gray-100);
+            color: var(--primary);
+        }
+
+        .search-container {
+            position: relative;
+        }
+
+        .search-input {
+            padding: 0.5rem 1rem 0.5rem 2.5rem;
+            border: 1px solid var(--gray-200);
+            border-radius: 8px;
+            width: 200px;
+            transition: width 0.3s, border-color 0.3s;
+            font-size: 0.9rem;
+        }
+
+        .search-input:focus {
+            outline: none;
+            border-color: var(--primary);
+            width: 280px;
+        }
+
+        .search-icon {
+            position: absolute;
+            left: 0.75rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--gray-400);
+        }
+
+        .cart-badge {
+            position: relative;
+        }
+
+        .cart-count {
+            position: absolute;
+            top: -2px;
+            right: -2px;
+            background: #ef4444;
+            color: white;
+            font-size: 0.7rem;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .logo-icon {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-weight: bold;
+            font-size: 1.25rem;
+        }
+
+        .company-name {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--gray-900);
+        }
+
+        .company-name span {
+            color: var(--primary);
+        }
+
+        nav {
+            display: flex;
+            gap: 1.5rem;
+            align-items: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--gray-600);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--primary);
+        }
+
+        .btn-whatsapp {
+            background: var(--secondary);
+            color: var(--white);
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .btn-whatsapp:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(16, 185, 129, 0.4);
+        }
+
+        /* Dragon Mascots */
+        .dragon-mascot {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 180px;
+            height: 180px;
+            z-index: 2;
+            filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.3));
+            animation: dragonFloat 3s ease-in-out infinite;
+        }
+
+        .dragon-left {
+            left: 2rem;
+        }
+
+        .dragon-right {
+            right: 2rem;
+            transform: translateY(-50%) scaleX(-1);
+        }
+
+        @keyframes dragonFloat {
+            0%, 100% { transform: translateY(-50%) translateX(0); }
+            50% { transform: translateY(-55%) translateX(0); }
+        }
+
+        .dragon-right {
+            animation: dragonFloatRight 3s ease-in-out infinite;
+        }
+
+        @keyframes dragonFloatRight {
+            0%, 100% { transform: translateY(-50%) scaleX(-1) translateX(0); }
+            50% { transform: translateY(-55%) scaleX(-1) translateX(0); }
+        }
+
+        /* Hero Section */
+        .hero {
+            background-image: url('https://scontent.fpiu3-1.fna.fbcdn.net/v/t1.6435-9/123491216_680508845931236_2553244468631714311_n.jpg?stp=dst-jpg_p526x296_tt6&_nc_cat=109&ccb=1-7&_nc_sid=13d280&_nc_ohc=MZcCi69WJUYQ7kNvwFCNBGH&_nc_oc=AdrCEwA2mqQMD5bT1eQcl3eaBxa0pGBzV7y_-8bJ30a1h38ZYIrwI2yvpGGSnPhYZbA&_nc_zt=23&_nc_ht=scontent.fpiu3-1.fna&_nc_gid=qhFP731dD8ukNeARflnQWw&_nc_ss=7a3a8&oh=00_Af1bCQTDxKhnmXxcHe9Dm6Mcj1_Tlng_Ihr32uuC4rkwew&oe=69F6B3B3');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            min-height: 500px;
+            padding: 6rem 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="2"/><circle cx="50" cy="50" r="30" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="2"/><circle cx="50" cy="50" r="20" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="2"/></svg>');
+            background-size: 200px;
+            animation: float 20s linear infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0) rotate(0deg); }
+            100% { transform: translateY(-200px) rotate(360deg); }
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 100px;
+            background: linear-gradient(to top, var(--gray-50), transparent);
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 60%);
+            animation: pulse 8s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 0.5; }
+            50% { transform: scale(1.1); opacity: 0.3; }
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            color: var(--white);
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 1.25rem;
+            margin-bottom: 2rem;
+        }
+
+        .hero-product {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 3rem;
+            flex-wrap: wrap;
+            perspective: 1000px;
+            transform-style: preserve-3d;
+        }
+
+        .hero-product .product-badge:nth-child(1) {
+            animation: badgePulse 2s ease-in-out infinite;
+            animation-delay: 0s;
+        }
+
+        .hero-product .product-badge:nth-child(2) {
+            animation: badgePulse 2s ease-in-out infinite;
+            animation-delay: 0.5s;
+        }
+
+        .hero-product .product-badge:nth-child(3) {
+            animation: badgePulse 2s ease-in-out infinite;
+            animation-delay: 1s;
+        }
+
+        @keyframes badgePulse {
+            0%, 100% { 
+                transform: translateY(0) scale(1);
+                box-shadow: 0 0 20px rgba(0, 212, 255, 0.3), inset 0 0 20px rgba(0, 212, 255, 0.1);
+            }
+            50% { 
+                transform: translateY(-8px) scale(1.05);
+                box-shadow: 0 0 40px rgba(0, 212, 255, 0.6), inset 0 0 30px rgba(0, 212, 255, 0.2);
+            }
+        }
+
+        .product-badge {
+            background: rgba(0, 0, 0, 0.6);
+            backdrop-filter: blur(10px);
+            padding: 1rem 1.5rem;
+            border-radius: 12px;
+            color: var(--white);
+            border: 2px solid rgba(0, 212, 255, 0.5);
+            box-shadow: 0 0 20px rgba(0, 212, 255, 0.3), inset 0 0 20px rgba(0, 212, 255, 0.1);
+            animation: badgeFloat 3s ease-in-out infinite;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .product-badge:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 30px rgba(0, 212, 255, 0.6), inset 0 0 30px rgba(0, 212, 255, 0.2);
+        }
+
+        @keyframes badgeFloat {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-5px); }
+        }
+
+        .product-badge strong {
+            display: block;
+            font-size: 1.5rem;
+            background: linear-gradient(135deg, #00d4ff, #7c3aed);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: gradientShift 3s ease-in-out infinite;
+        }
+
+        /* Product Section */
+        .product-section {
+            padding: 5rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--gray-900);
+            margin-bottom: 0.5rem;
+        }
+
+        .section-title p {
+            color: var(--gray-600);
+            font-size: 1.125rem;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .product-card {
+            background: var(--white);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: 0 12px 40px rgba(30, 58, 138, 0.25);
+        }
+
+        .product-image {
+            height: 250px;
+            background: linear-gradient(180deg, var(--gray-100) 0%, var(--gray-50) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .product-can {
+            width: 120px;
+            height: 180px;
+            background: linear-gradient(135deg, #e879f9 0%, #c026d3 50%, #a21caf 100%);
+            border-radius: 12px 12px 20px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-weight: bold;
+            font-size: 0.875rem;
+            text-align: center;
+            box-shadow: 0 8px 24px rgba(192, 38, 211, 0.4);
+            position: relative;
+        }
+
+        .product-can::before {
+            content: '';
+            position: absolute;
+            top: 8px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 20px;
+            background: rgba(255, 255, 255, 0.3);
+            border-radius: 4px;
+        }
+
+        .product-badge-sale {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: var(--accent);
+            color: var(--white);
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-weight: 700;
+            font-size: 0.875rem;
+        }
+
+        .product-info {
+            padding: 1.5rem;
+        }
+
+        .product-info h3 {
+            font-size: 1.5rem;
+            color: var(--gray-900);
+            margin-bottom: 0.5rem;
+        }
+
+        .product-info .description {
+            color: var(--gray-600);
+            margin-bottom: 1rem;
+        }
+
+        .product-features {
+            list-style: none;
+            margin-bottom: 1.5rem;
+        }
+
+        .product-features li {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--gray-600);
+            margin-bottom: 0.5rem;
+            font-size: 0.9rem;
+        }
+
+        .product-features li::before {
+            content: '✓';
+            color: var(--secondary);
+            font-weight: bold;
+        }
+
+        .product-price {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .original-price {
+            text-decoration: line-through;
+            color: var(--gray-600);
+            font-size: 0.9rem;
+        }
+
+        .current-price {
+            font-size: 1.75rem;
+            font-weight: 800;
+            color: var(--primary);
+        }
+
+        .btn-buy {
+            width: 100%;
+            padding: 1rem;
+            background: var(--secondary);
+            color: var(--white);
+            border: none;
+            border-radius: 12px;
+            font-size: 1.125rem;
+            font-weight: 700;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-buy::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            transition: left 0.5s;
+        }
+
+        .btn-buy:hover {
+            background: #059669;
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: 0 8px 25px rgba(16, 185, 129, 0.4);
+        }
+
+        .btn-buy:hover::before {
+            left: 100%;
+        }
+
+        /* Benefits Section */
+        .benefits {
+            background: var(--white);
+            padding: 5rem 2rem;
+        }
+
+        .benefits-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .benefit-card {
+            text-align: center;
+            padding: 2rem;
+            border-radius: 16px;
+            background: var(--gray-50);
+            transition: transform 0.3s;
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .benefit-icon {
+            width: 64px;
+            height: 64px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem;
+            font-size: 1.5rem;
+        }
+
+        .benefit-card h3 {
+            color: var(--gray-900);
+            margin-bottom: 0.5rem;
+        }
+
+        .benefit-card p {
+            color: var(--gray-600);
+            font-size: 0.9rem;
+        }
+
+        /* Contact Section */
+        .contact-section {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            padding: 5rem 2rem;
+            text-align: center;
+        }
+
+        .contact-content {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .contact-content h2 {
+            color: var(--white);
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .contact-content p {
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 2rem;
+            font-size: 1.125rem;
+        }
+
+        .whatsapp-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            background: #25D366;
+            color: var(--white);
+            padding: 1rem 2.5rem;
+            border-radius: 12px;
+            font-size: 1.25rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .whatsapp-button:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 24px rgba(37, 211, 102, 0.5);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--gray-900);
+            color: var(--white);
+            padding: 4rem 2rem 2rem;
+        }
+
+        .footer-main {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+        }
+
+        .footer-section h4 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 1.25rem;
+            color: var(--white);
+            position: relative;
+            padding-bottom: 0.75rem;
+        }
+
+        .footer-section h4::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 40px;
+            height: 3px;
+            background: var(--secondary);
+            border-radius: 2px;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.75rem;
+        }
+
+        .footer-section ul li a {
+            color: var(--gray-400);
+            text-decoration: none;
+            transition: color 0.3s;
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .footer-section ul li a:hover {
+            color: var(--secondary);
+        }
+
+        .footer-contact-info {
+            color: var(--gray-400);
+            font-size: 0.9rem;
+        }
+
+        .footer-contact-info p {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .footer-contact-info a {
+            color: var(--gray-400);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-contact-info a:hover {
+            color: var(--secondary);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .social-links a {
+            width: 40px;
+            height: 40px;
+            background: var(--gray-800);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gray-400);
+            transition: all 0.3s;
+        }
+
+        .social-links a:hover {
+            background: var(--secondary);
+            color: var(--white);
+            transform: translateY(-3px);
+        }
+
+        .payment-methods {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-top: 1rem;
+        }
+
+        .payment-icon {
+            background: var(--gray-100);
+            padding: 0.5rem 0.75rem;
+            border-radius: 6px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: var(--gray-700);
+        }
+
+        .delivery-info {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 1rem;
+            background: var(--gray-800);
+            border-radius: 8px;
+            margin-bottom: 1rem;
+        }
+
+        .delivery-icon {
+            font-size: 1.5rem;
+        }
+
+        .delivery-text {
+            font-size: 0.85rem;
+            color: var(--gray-300);
+        }
+
+        .delivery-text strong {
+            display: block;
+            color: var(--white);
+            margin-bottom: 0.25rem;
+        }
+
+        .footer-bottom {
+            max-width: 1200px;
+            margin: 3rem auto 0;
+            padding-top: 2rem;
+            border-top: 1px solid var(--gray-800);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .footer-copyright {
+            color: var(--gray-500);
+            font-size: 0.875rem;
+        }
+
+        .footer-legal {
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        .footer-legal a {
+            color: var(--gray-500);
+            text-decoration: none;
+            font-size: 0.875rem;
+            transition: color 0.3s;
+        }
+
+        .footer-legal a:hover {
+            color: var(--secondary);
+        }
+
+        .certifications {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+            margin-top: 1.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid var(--gray-800);
+        }
+
+        .certification-badge {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.8rem;
+            color: var(--gray-400);
+            background: var(--gray-800);
+            padding: 0.5rem 0.75rem;
+            border-radius: 6px;
+        }
+
+        .certification-badge svg {
+            width: 18px;
+            height: 18px;
+            color: var(--secondary);
+        }
+
+        .footer-logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .footer-logo span {
+            color: var(--secondary);
+        }
+
+        .footer-info p {
+            color: var(--gray-400);
+            margin-bottom: 0.5rem;
+        }
+
+        /* Ensure Product Styles */
+        .ensure-section {
+            padding: 5rem 2rem;
+            background: linear-gradient(180deg, #fef3c7 0%, #fde68a 100%);
+        }
+
+        .ensure-product-card {
+            background: var(--white);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .ensure-product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .ensure-can {
+            width: 100px;
+            height: 150px;
+            border-radius: 10px 10px 16px 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-weight: bold;
+            font-size: 0.75rem;
+            text-align: center;
+            position: relative;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+        }
+
+        .ensure-can.vanilla {
+            background: linear-gradient(135deg, #fcd34d 0%, #f59e0b 50%, #d97706 100%);
+        }
+
+        .ensure-can.chocolate {
+            background: linear-gradient(135deg, #78350f 0%, #92400e 50%, #78350f 100%);
+        }
+
+        .ensure-can::before {
+            content: '';
+            position: absolute;
+            top: 6px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 50px;
+            height: 16px;
+            background: rgba(255, 255, 255, 0.25);
+            border-radius: 3px;
+        }
+
+        .flavor-badge {
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .flavor-badge.vanilla {
+            background: #fef3c7;
+            color: #92400e;
+        }
+
+        .flavor-badge.chocolate {
+            background: #fce7f3;
+            color: #9d174d;
+        }
+
+        .size-badge {
+            display: inline-block;
+            padding: 0.5rem 1rem;
+            background: var(--primary);
+            color: var(--white);
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            margin: 0.25rem;
+        }
+
+        /* PediaSure 1.6kg Styles */
+        .pediasure-large-card {
+            background: var(--white);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+            transition: transform 0.3s, box-shadow 0.3s;
+            border: 3px solid var(--primary);
+        }
+
+        .pediasure-large-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 16px 50px rgba(0, 0, 0, 0.2);
+        }
+
+        .pediasure-large-image {
+            height: 300px;
+            background: linear-gradient(180deg, #e0e7ff 0%, #c7d2fe 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .pediasure-can-large {
+            width: 140px;
+            height: 200px;
+            background: linear-gradient(135deg, #e879f9 0%, #c026d3 50%, #a21caf 100%);
+            border-radius: 14px 14px 24px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-weight: bold;
+            font-size: 0.9rem;
+            text-align: center;
+            box-shadow: 0 12px 32px rgba(192, 38, 211, 0.5);
+            position: relative;
+        }
+
+        .pediasure-can-large::before {
+            content: '';
+            position: absolute;
+            top: 10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 70px;
+            height: 24px;
+            background: rgba(255, 255, 255, 0.3);
+            border-radius: 4px;
+        }
+
+        .large-badge {
+            position: absolute;
+            top: 1rem;
+            left: 1rem;
+            background: var(--accent);
+            color: var(--white);
+            padding: 0.75rem 1.25rem;
+            border-radius: 25px;
+            font-weight: 800;
+            font-size: 1rem;
+            box-shadow: 0 4px 12px rgba(245, 158, 11, 0.5);
+        }
+
+        /* Dynamic product images */
+        .dynamic-product-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        .product-image-container {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #f3f4f6 0%, #e5e7eb 100%);
+        }
+
+        .product-image-container img {
+            max-width: 80%;
+            max-height: 80%;
+            object-fit: contain;
+        }
+
+        /* Video Section - Professional Layout */
+        .videos-section {
+            background: linear-gradient(180deg, #f0f9ff 0%, #e0f2fe 100%);
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+
+        .videos-section .section-title {
+            margin-bottom: 2rem;
+        }
+
+        .videos-section .section-title h2 {
+            color: var(--primary);
+            font-size: 2rem;
+        }
+
+        .videos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .video-card {
+            background: var(--white);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .video-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .video-thumbnail {
+            position: relative;
+            cursor: pointer;
+            overflow: hidden;
+        }
+
+        .video-thumbnail img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .video-card:hover .video-thumbnail img {
+            transform: scale(1.05);
+        }
+
+        .video-thumbnail::before {
+            content: '▶';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 60px;
+            height: 60px;
+            background: rgba(30, 58, 138, 0.9);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+            transition: background 0.3s;
+        }
+
+        .video-card:hover .video-thumbnail::before {
+            background: var(--primary);
+        }
+
+        .video-info {
+            padding: 1.25rem;
+        }
+
+        .video-info h4 {
+            color: var(--gray-900);
+            font-size: 1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .video-info p {
+            color: var(--gray-600);
+            font-size: 0.875rem;
+        }
+
+        .instagram-embed {
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+            margin: 1rem;
+        }
+
+        /* Product Section Improvements */
+        .product-category-header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+            margin: 2.5rem 0 1.5rem;
+            padding: 1rem 2rem;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            border-radius: 12px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .product-category-header h3 {
+            color: var(--white);
+            font-size: 1.5rem;
+            margin: 0;
+        }
+
+        .product-category-header .icon {
+            font-size: 1.75rem;
+        }
+
+        /* Parallax effect */
+        .parallax-section {
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+
+        /* Grouped products with category labels */
+        .product-group {
+            margin-bottom: 2rem;
+        }
+
+        .product-group-header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.75rem;
+            padding: 1rem 1.5rem;
+            background: var(--white);
+            border-radius: 50px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            margin: 2rem auto 1.5rem;
+            max-width: 500px;
+            border: 2px solid var(--primary);
+        }
+
+        .product-group-header h3 {
+            color: var(--primary);
+            font-size: 1.25rem;
+            font-weight: 700;
+        }
+
+        .product-group-header .icon {
+            font-size: 1.5rem;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            .header-container {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            nav {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .section-title h2 {
+                font-size: 2rem;
+            }
+
+            .product-price {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 0.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-top">
+            <div class="header-top-container">
+                <div class="header-top-links">
+                    <span>📍 Lima, Perú</span>
+                    <span>🚚 Entregas en todo el Perú</span>
+                </div>
+                <div class="header-top-links">
+                    <a href="#">📧 formolacjavisac@gmail.com</a>
+                    <a href="#">📞 (01) 234-5678</a>
+                    <a href="#" class="libro-reclamaciones">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>
+                        Libro de Reclamaciones
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="header-container">
+            <div class="logo">
+                <div class="logo-icon">F&J</div>
+                <div class="company-name"><span>Formolac</span> & Javi SAC</div>
+            </div>
+            
+            <nav class="main-nav">
+                <a href="#">Inicio</a>
+                <a href="#productos">Productos</a>
+                <a href="#beneficios">Beneficios</a>
+                <a href="#contacto">Contacto</a>
+                <a href="#">Nosotros</a>
+            </nav>
+            
+            <div class="header-actions">
+                <div class="search-container">
+                    <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+                    <input type="text" class="search-input" placeholder="Buscar productos...">
+                </div>
+                <a href="#" class="header-icon-btn" title="Mi Cuenta">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                </a>
+                <a href="#" class="header-icon-btn cart-badge" title="Carrito de Compras">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+                    <span class="cart-count">0</span>
+                </a>
+                <a href="https://wa.me/16319371733" class="btn-whatsapp" target="_blank">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.434-5.4c2.023-3.113 5.524-5.193 9.548-5.193a9.87 9.87 0 019.548 5.193c.057.218.108.446.148.676a9.87 9.87 0 01-5.32 5.32l-.424.424a2.994 2.994 0 01-2.131.856"/></svg>
+                    WhatsApp
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <img src="https://img.freepik.com/vector-premium/fierce-red-dragon-head-mascot-for-gaming-and-esport_1300082-24742.jpg" alt="Dragon Mascot" class="dragon-mascot dragon-left">
+        <img src="https://img.freepik.com/vector-premium/fierce-red-dragon-head-mascot-for-gaming-and-esport_1300082-24742.jpg" alt="Dragon Mascot" class="dragon-mascot dragon-right">
+        <div class="hero-content">
+            <h1>🍫 PediaSure & Ensure - Nutrición Profesional</h1>
+            <p>Fórmulas nutricionales científicamente diseñadas para el crecimiento y desarrollo óptimo. Distribuidores autorizados Formolac & Javi SAC.</p>
+            
+            <div class="hero-product">
+                <div class="product-badge">
+                    <strong>20+</strong>
+                    Vitaminas y Minerales
+                </div>
+                <div class="product-badge">
+                    <strong>100%</strong>
+                    Complete & Balanced
+                </div>
+                <div class="product-badge">
+                    <strong>🚀</strong>
+                    Envío Rápido
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Section -->
+    <section class="product-section" id="productos">
+        <div class="section-title">
+            <h2>Nuestros Productos PediaSure</h2>
+            <p>Encuentra la fórmula perfecta para las necesidades de tu niño</p>
+        </div>
+
+        <div class="product-group">
+            <div class="product-group-header">
+                <span class="icon">🧒</span>
+                <h3>Formato 400g - Ideal para probar</h3>
+            </div>
+            <div class="product-grid">
+            <!-- Product 1 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <span class="product-badge-sale">Más Vendido</span>
+                    <img src="https://media.falabella.com/tottusPE/40442425_1/public" alt="PediaSure Vainilla 400g" style="max-width: 80%; max-height: 200px; object-fit: contain;">
+                </div>
+                <div class="product-info">
+                    <h3>PediaSure Complete</h3>
+                    <p class="description">Fórmula completa para niños de 1 a 10 años con crecimiento saludable.</p>
+                    <ul class="product-features">
+                        <li>20+ vitaminasy minerales esenciales</li>
+                        <li>Proteínas de alta calidad</li>
+                        <li> DHA para el cerebro</li>
+                        <li>Prebióticos para digestión saludable</li>
+                        <li>Sin colorantes artificiales</li>
+                    </ul>
+                    <div class="product-price">
+                        <span class="original-price">Antes: S/52.00</span>
+                        <span class="current-price">S/42.00</span>
+                    </div>
+                    <a href="https://wa.me/16319371733?text=Hola%20Formolac%20%26%20Javi%20SAC%2C%20quiero%20comprar%20PediaSure%20Complete" class="btn-buy" target="_blank">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.434-5.4c2.023-3.113 5.524-5.193 9.548-5.193a9.87 9.87 0 019.548 5.193c.057.218.108.446.148.676a9.87 9.87 0 01-5.32 5.32l-.424.424a2.994 2.994 0 01-2.131.856"/>
+                        </svg>
+                        Comprar por WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <span class="product-badge-sale">Popular</span>
+                    <img src="https://media.falabella.com/tottusPE/43451498_1/w=1200,h=1200,fit=pad" alt="PediaSure Chocolate 400g" style="max-width: 80%; max-height: 200px; object-fit: contain;">
+                </div>
+                <div class="product-info">
+                    <h3>PediaSure Peptamen</h3>
+                    <p class="description">Fórmula especializada para niños con sensibilidad digestiva.</p>
+                    <ul class="product-features">
+                        <li>Proteínas predigeridas</li>
+                        <li>Fácil absorción</li>
+                        <li>Reduce cólicos y gases</li>
+                        <li>Para intolerancia a la lactosa</li>
+                        <li>Nutrición completa y balanceada</li>
+                    </ul>
+                    <div class="product-price">
+                        <span class="original-price">Antes: S/110.00</span>
+                        <span class="current-price">S/90.00</span>
+                    </div>
+                    <a href="https://wa.me/16319371733?text=Hola%20Formolac%20%26%20Javi%20SAC%2C%20quiero%20comprar%20PediaSure%20Peptamen" class="btn-buy" target="_blank">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.434-5.4c2.023-3.113 5.524-5.193 9.548-5.193a9.87 9.87 0 019.548 5.193c.057.218.108.446.148.676a9.87 9.87 0 01-5.32 5.32l-.424.424a2.994 2.994 0 01-2.131.856"/>
+                        </svg>
+                        Comprar por WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <span class="product-badge-sale">Nuevo</span>
+                    <img src="https://wongfood.vtexassets.com/arquivos/ids/780779-800-auto?v=638890620465930000&width=800&height=auto&aspect=true" alt="PediaSure Vainilla 400g" style="max-width: 80%; max-height: 200px; object-fit: contain;">
+                </div>
+                <div class="product-info">
+                    <h3>PediaSure Plus Immune</h3>
+                    <p class="description">Fórmula Avanzada con Zinc, Selenio y Vitaminas para las defensas.</p>
+                    <ul class="product-features">
+                        <li>Vitamina C y Zinc</li>
+                        <li>Selenio para defensas</li>
+                        <li>Vitaminas A, D, E</li>
+                        <li>Ácidos grasos omega-3</li>
+                        <li>Protección immunitycomplete</li>
+                    </ul>
+                    <div class="product-price">
+                        <span class="original-price">Antes: S/190.00</span>
+                        <span class="current-price">S/155.00</span>
+                    </div>
+                    <a href="https://wa.me/16319371733?text=Hola%20Formolac%20%26%20Javi%20SAC%2C%20quiero%20comprar%20PediaSure%20Plus%20Immune" class="btn-buy" target="_blank">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.434-5.4c2.023-3.113 5.524-5.193 9.548-5.193a9.87 9.87 0 019.548 5.193c.057.218.108.446.148.676a9.87 9.87 0 01-5.32 5.32l-.424.424a2.994 2.994 0 01-2.131.856"/>
+                        </svg>
+                        Comprar por WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ensure Products Section -->
+    <section class="videos-section" style="padding: 2rem; margin-top: 2rem;">
+        <div class="section-title">
+            <h2>🍫 Ensure - Nutrición Avanzada</h2>
+            <p>Fórmulas científicas para todas las edades</p>
+        </div>
+        <div class="videos-grid" style="max-width: 600px;">
+            <div class="instagram-embed">
+                <iframe src="https://www.instagram.com/reel/DLzyOOTtvon/embed" width="100%" height="400" frameborder="0" scrolling="no" allowtransparency="true" style="border: 0; display: block;"></iframe>
+            </div>
+            <div class="instagram-embed">
+                <iframe src="https://www.instagram.com/p/C3vGtY5MMUn/embed" width="100%" height="400" frameborder="0" scrolling="no" allowtransparency="true" style="border: 0; display: block;"></iframe>
+            </div>
+        </div>
+    </section>
+    <section class="product-section">
+        <div class="product-group">
+            <div class="product-group-header">
+                <span class="icon">🥛</span>
+                <h3>Formato 400gr</h3>
+            </div>
+            <div class="product-grid">
+    <section style="background: linear-gradient(180deg, #f0f9ff 0%, #e0f2fe 100%); padding: 3rem 2rem; text-align: center;">
+        <div style="max-width: 400px; margin: 0 auto; border-radius: 16px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,0.15);">
+            <iframe src="https://www.instagram.com/reel/DLzyOOTtvon/embed" width="100%" height="700" frameborder="0" scrolling="no" allowtransparency="true" style="border: 0; display: block;"></iframe>
+        </div>
+        <div style="max-width: 400px; margin: 2rem auto 0; border-radius: 16px; overflow: hidden; box-shadow: 0 8px 32px rgba(0,0,0,0.15);">
+            <iframe src="https://www.instagram.com/p/C3vGtY5MMUn/embed" width="100%" height="700" frameborder="0" scrolling="no" allowtransparency="true" style="border: 0; display: block;"></iframe>
+        </div>
+    </section>
+        <div class="product-section">
+            <div class="section-title">
+                <h2>Ensure - Nutrición Avanzada</h2>
+                <p>Fórmulas científicas para todas las edades. Sabor Vainilla y Chocolate disponibles</p>
+            </div>
+
+            <h3 style="text-align: center; color: #1e3a8a; margin: 2rem 0 1.5rem; font-size: 1.5rem;">Formato 400gr</h3>
+            <div class="product-grid">
+                <!-- Ensure 400g Vainilla -->
+                <div class="ensure-product-card">
+                    <div class="product-image" style="display: flex; flex-direction: column; align-items: center; padding: 2rem; background: linear-gradient(180deg, #fef3c7 0%, #fde68a 100%);">
+                        <span class="flavor-badge vanilla">🥛 Vainilla</span>
+                        <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQrl9uyDd3mdAHxEBp1RB7P6CtiO5ta7kkpCgH5uxwMgy79V0HA8_ipyZEkteGNIKZYCL8b4CqM7Qh80D0t9HaJa2cbKZpEZjWPd9REFdahLaw4NcfbCyuHJ9u5fbCurj9F041g26rI&usqp=CAc" alt="Ensure Vainilla 400gr" style="max-width: 80%; max-height: 180px; object-fit: contain; border-radius: 12px; box-shadow: 0 4px 16px rgba(0,0,0,0.2);">
+                        <span class="size-badge">400gr</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Ensure Vainilla</h3>
+                        <p class="description">Fórmula nutricional completa sabor vainilla.</p>
+                        <ul class="product-features">
+                            <li>20+ vitaminas y minerales</li>
+                            <li>Alta proteína</li>
+                            <li>Sabor vainilla premium</li>
+                            <li>Fácil digestión</li>
+                        </ul>
+                        <div class="product-price">
+                            <span class="original-price">Antes: S/56.00</span>
+                            <span class="current-price">S/46.00</span>
+                        </div>
+                        <a href="https://wa.me/16319371733?text=Hola%2C%20quiero%20comprar%20Ensure%20vainilla%20400gr" class="btn-buy" target="_blank">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.434-5.4c2.023-3.113 5.524-5.193 9.548-5.193a9.87 9.87 0 019.548 5.193c.057.218.108.446.148.676a9.87 9.87 0 01-5.32 5.32l-.424.424a2.994 2.994 0 01-2.131.856"/></svg>
+                            Comprar Vainilla 400gr
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Ensure 400g Chocolate -->
+                <div class="ensure-product-card">
+                    <div class="product-image" style="display: flex; flex-direction: column; align-items: center; padding: 2rem; background: linear-gradient(180deg, #78350f 0%, #92400e 100%);">
+                        <span class="flavor-badge chocolate">🍫 Chocolate</span>
+                        <img src="https://mercury.vtexassets.com/arquivos/ids/19812854-800-800?v=638730230633370000&width=800&height=800&aspect=true" alt="Ensure Chocolate 400gr" style="max-width: 80%; max-height: 180px; object-fit: contain; border-radius: 12px; box-shadow: 0 4px 16px rgba(0,0,0,0.2);">
+                        <span class="size-badge">400gr</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Ensure Chocolate</h3>
+                        <p class="description">Fórmula nutricional completa sabor chocolate.</p>
+                        <ul class="product-features">
+                            <li>20+ vitaminas y minerales</li>
+                            <li>Alta proteína</li>
+                            <li>Sabor chocolate intenso</li>
+                            <li>Fácil digestión</li>
+                        </ul>
+                        <div class="product-price">
+                            <span class="original-price">Antes: S/56.00</span>
+                            <span class="current-price">S/46.00</span>
+                        </div>
+                        <a href="https://wa.me/16319371733?text=Hola%2C%20quiero%20comprar%20Ensure%20chocolate%20400gr" class="btn-buy" target="_blank">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.434-5.4c2.023-3.113 5.524-5.193 9.548-5.193a9.87 9.87 0 019.548 5.193c.057.218.108.446.148.676a9.87 9.87 0 01-5.32 5.32l-.424.424a2.994 2.994 0 01-2.131.856"/></svg>
+                            Comprar Chocolate 400gr
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-group-header">
+                <span class="icon">📦</span>
+                <h3>Formato 850gr - Mejor Precio</h3>
+            </div>
+            <div class="product-grid">
+                <!-- Ensure 850g Vanilla -->
+                <div class="ensure-product-card">
+                    <div class="product-image" style="display: flex; flex-direction: column; align-items: center; padding: 2rem; background: linear-gradient(180deg, #fef3c7 0%, #fde68a 100%);">
+                        <span class="flavor-badge vanilla">🥛 Vainilla</span>
+                        <img src="https://perufarma.com.pe/wp-content/uploads/2023/05/216400.jpg" alt="Ensure Vainilla 850gr" style="max-width: 80%; max-height: 180px; object-fit: contain; border-radius: 12px; box-shadow: 0 4px 16px rgba(0,0,0,0.2);">
+                        <span class="size-badge">850gr</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Ensure Vainilla</h3>
+                        <p class="description">Formato grande fórmula nutricional completa.</p>
+                        <ul class="product-features">
+                            <li>20+ vitaminas y minerales</li>
+                            <li>Alta proteína</li>
+                            <li>35 porciones aprox.</li>
+                            <li>Sabor vainilla premium</li>
+                        </ul>
+                        <div class="product-price">
+                            <span class="original-price">Antes: S/110.00</span>
+                            <span class="current-price">S/90.00</span>
+                        </div>
+                        <a href="https://wa.me/16319371733?text=Hola%2C%20quiero%20comprar%20Ensure%20vainilla%20850gr" class="btn-buy" target="_blank">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.434-5.4c2.023-3.113 5.524-5.193 9.548-5.193a9.87 9.87 0 019.548 5.193c.057.218.108.446.148.676a9.87 9.87 0 01-5.32 5.32l-.424.424a2.994 2.994 0 01-2.131.856"/></svg>
+                            Comprar Vainilla 850gr
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Ensure 850g Chocolate -->
+                <div class="ensure-product-card">
+                    <div class="product-image" style="display: flex; flex-direction: column; align-items: center; padding: 2rem; background: linear-gradient(180deg, #d97706 0%, #92400e 100%);">
+                        <span class="flavor-badge chocolate">🍫 Chocolate</span>
+                        <img src="https://www.hogarysalud.com.pe/wp-content/uploads/2024/10/00206117.jpg" alt="Ensure Chocolate 850gr" style="max-width: 80%; max-height: 180px; object-fit: contain; border-radius: 12px; box-shadow: 0 4px 16px rgba(0,0,0,0.2);">
+                        <span class="size-badge">850gr</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Ensure Chocolate</h3>
+                        <p class="description">Formato grande fórmula nutricional completa.</p>
+                        <ul class="product-features">
+                            <li>20+ vitaminas y minerales</li>
+                            <li>Alta proteína</li>
+                            <li>35 porciones aprox.</li>
+                            <li>Sabor chocolate intenso</li>
+                        </ul>
+                        <div class="product-price">
+                            <span class="original-price">Antes: S/110.00</span>
+                            <span class="current-price">S/90.00</span>
+                        </div>
+                        <a href="https://wa.me/16319371733?text=Hola%2C%20quiero%20comprar%20Ensure%20chocolate%20850gr" class="btn-buy" target="_blank">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.434-5.4c2.023-3.113 5.524-5.193 9.548-5.193a9.87 9.87 0 019.548 5.193c.057.218.108.446.148.676a9.87 9.87 0 01-5.32 5.32l-.424.424a2.994 2.994 0 01-2.131.856"/></svg>
+                            Comprar Chocolate 850gr
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Videos Section - PediaSure 1.6kg -->
+    <section class="videos-section" style="padding: 2rem;">
+        <div class="videos-grid" style="max-width: 800px; margin: 0 auto;">
+            <div class="video-card" style="margin: 0 auto;">
+                <a href="https://www.facebook.com/reel/831392382845734" target="_blank" rel="noopener noreferrer">
+                    <div class="video-thumbnail">
+                        <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcDk3N3k3N3k3N3k3N3k3N3k3N3k3N3k3N3k3N3k3N3k3N3k3N3k3ZyZlcD12MV9pbnRlcm5hbF9naWZfY29sb3JfaWNvbl8xNzY2NDMyMyZjcD0z/LmNwrBhejkDOh8z1DS/giphy.gif" alt="PediaSure Growth">
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+    
+    <section class="product-section" style="background: linear-gradient(180deg, #f0f9ff 0%, #e0f2fe 100%);">
+        <div class="section-title">
+            <h2>PediaSure Formato Grande - 1.6kg</h2>
+            <p>El formato más económico para tu niño. Mayor cantidad, mejor precio.</p>
+        </div>
+
+        <div class="product-group">
+            <div class="product-group-header">
+                <span class="icon">🏆</span>
+                <h3>Formato 1.6kg - Best Seller</h3>
+            </div>
+            <div class="product-grid" style="grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));">
+            <!-- PediaSure 1.6kg Complete -->
+            <div class="pediasure-large-card">
+                <div class="pediasure-large-image">
+                    <span class="large-badge">1.6KG - BEST SELLER</span>
+                    <img src="https://wongfood.vtexassets.com/arquivos/ids/780779-800-auto?v=638890620465930000&width=800&height=auto&aspect=true" alt="PediaSure Vainilla 1.6kg" style="max-width: 70%; max-height: 250px; object-fit: contain;">
+                </div>
+                <div class="product-info">
+                    <h3>PediaSure Complete 1.6kg</h3>
+                    <p class="description">El formato más grande y económico. Fórmula completa para crecimiento saludable.</p>
+                    <ul class="product-features">
+                        <li>1.6kg - 32 porciones</li>
+                        <li>20+ vitaminas y minerales</li>
+                        <li> DHA para el cerebro</li>
+                        <li>Proteínas de alta calidad</li>
+                        <li>Perfecto para toda la familia</li>
+                    </ul>
+                    <div class="product-price">
+                        <span class="original-price">Antes: S/195.00</span>
+                        <span class="current-price">S/155.00</span>
+                    </div>
+                    <a href="https://wa.me/16319371733?text=Hola%2C%20quiero%20comprar%20PediaSure%20Complete%201.6kg" class="btn-buy" target="_blank">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.434-5.4c2.023-3.113 5.524-5.193 9.548-5.193a9.87 9.87 0 019.548 5.193c.057.218.108.446.148.676a9.87 9.87 0 01-5.32 5.32l-.424.424a2.994 2.994 0 01-2.131.856"/></svg>
+                        Comprar 1.6kg - AHORA
+                    </a>
+                </div>
+            </div>
+
+            <!-- PediaSure 1.6kg Peptamen -->
+            <div class="pediasure-large-card">
+                <div class="pediasure-large-image">
+                    <span class="large-badge">ESPECIAL DIGESTIVO</span>
+                    <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcShrtpWD6wb4oAc_Xmrvxla6XL3HfShBMbSyrc3pNOaw0zQiWEe3OTD72LpTEP8EBlZogwQCrBDtJzrrNCDD1eFXkARw0WzuRhz4vQ5IlmoalLPS70cEier5oHqe95bVkQeY0EGNqTojkU&usqp=CAc" alt="PediaSure Chocolate 1.6kg" style="max-width: 70%; max-height: 250px; object-fit: contain;">
+                </div>
+                <div class="product-info">
+                    <h3>PediaSure Peptamen 1.6kg</h3>
+                    <p class="description">Formato grande para niños con sensibilidad digestiva.</p>
+                    <ul class="product-features">
+                        <li>1.6kg - 32 porciones</li>
+                        <li>Proteínas predigeridas</li>
+                        <li>Fácil absorción</li>
+                        <li>Para intolerancia a lactosa</li>
+                        <li>Reduce cólicos y gases</li>
+                    </ul>
+                    <div class="product-price">
+                        <span class="original-price">Antes: S/210.00</span>
+                        <span class="current-price">S/169.00</span>
+                    </div>
+                    <a href="https://wa.me/16319371733?text=Hola%2C%20quiero%20comprar%20PediaSure%20Peptamen%201.6kg" class="btn-buy" target="_blank">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.434-5.4c2.023-3.113 5.524-5.193 9.548-5.193a9.87 9.87 0 019.548 5.193c.057.218.108.446.148.676a9.87 9.87 0 01-5.32 5.32l-.424.424a2.994 2.994 0 01-2.131.856"/></svg>
+                        Comprar 1.6kg - AHORA
+                    </a>
+                </div>
+            </div>
+
+            <!-- PediaSure 1.6kg Chocolate -->
+            <div class="pediasure-large-card">
+                <div class="pediasure-large-image">
+                    <span class="large-badge">CHOCOLATE</span>
+                    <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcShrtpWD6wb4oAc_Xmrvxla6XL3HfShBMbSyrc3pNOaw0zQiWEe3OTD72LpTEP8EBlZogwQCrBDtJzrrNCDD1eFXkARw0WzuRhz4vQ5IlmoalLPS70cEier5oHqe95bVkQeY0EGNqTojkU&usqp=CAc" alt="PediaSure Chocolate 1.6kg" style="max-width: 70%; max-height: 250px; object-fit: contain;">
+                </div>
+                <div class="product-info">
+                    <h3>PediaSure Chocolate 1.6kg</h3>
+                    <p class="description">El formato más grande y económico. Fórmula completa sabor chocolate.</p>
+                    <ul class="product-features">
+                        <li>1.6kg - 32 porciones</li>
+                        <li>20+ vitaminas y minerales</li>
+                        <li>Alta proteína</li>
+                        <li>Sabor chocolate intenso</li>
+                        <li>Para crecimiento saludable</li>
+                    </ul>
+                    <div class="product-price">
+                        <span class="original-price">Antes: S/210.00</span>
+                        <span class="current-price">S/169.00</span>
+                    </div>
+                    <a href="https://wa.me/16319371733?text=Hola%2C%20quiero%20comprar%20PediaSure%20Chocolate%201.6kg" class="btn-buy" target="_blank">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.434-5.4c2.023-3.113 5.524-5.193 9.548-5.193a9.87 9.87 0 019.548 5.193c.057.218.108.446.148.676a9.87 9.87 0 01-5.32 5.32l-.424.424a2.994 2.994 0 01-2.131.856"/></svg>
+                        Comprar 1.6kg - AHORA
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Similac 3 Section -->
+    <section class="product-section" style="background: linear-gradient(180deg, #e0f2fe 0%, #bae6fd 100%);">
+        <div class="section-title">
+            <h2>Similac 3 - Para Niños de 3+ Años</h2>
+            <p>Nutrición avanzada para el crecimiento de tu niño.</p>
+        </div>
+
+        <div class="product-group">
+            <div class="product-group-header">
+                <span class="icon">🌟</span>
+                <h3>Similac 3 - Nutrición Avanzada</h3>
+            </div>
+            <div class="product-grid" style="grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));">
+            <!-- Similac 3 350gr Vainilla -->
+            <div class="ensure-product-card">
+                <div class="product-image" style="display: flex; flex-direction: column; align-items: center; padding: 2rem; background: linear-gradient(180deg, #fef3c7 0%, #fde68a 100%);">
+                    <span class="flavor-badge vanilla">🥛 Vainilla</span>
+                    <img src="https://dcuk1cxrnzjkh.cloudfront.net/imagesproducto/067224L.jpg" alt="Similac 3 Vainilla 350gr" style="max-width: 80%; max-height: 180px; object-fit: contain; border-radius: 12px; box-shadow: 0 4px 16px rgba(0,0,0,0.2);">
+                    <span class="size-badge">350gr</span>
+                </div>
+                <div class="product-info">
+                    <h3>Similac 3 Vainilla</h3>
+                    <p class="description">Fórmula nutricional para niños de 3 a 10 años.</p>
+                    <ul class="product-features">
+                        <li>350gr - 14 porciones</li>
+                        <li>12 vitaminas y minerales</li>
+                        <li>DHA para el cerebro</li>
+                        <li>Sin azúcar añadida</li>
+                    </ul>
+                    <div class="product-price">
+                        <span class="original-price">Antes: S/42.00</span>
+                        <span class="current-price">S/32.00</span>
+                    </div>
+                    <a href="https://wa.me/16319371733?text=Hola%2C%20quiero%20comprar%20Similac%203%20vainilla%20350gr" class="btn-buy" target="_blank">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.434-5.4c2.023-3.113 5.524-5.193 9.548-5.193a9.87 9.87 0 019.548 5.193c.057.218.108.446.148.676a9.87 9.87 0 01-5.32 5.32l-.424.424a2.994 2.994 0 01-2.131.856"/></svg>
+                        Comprar 350gr - S/32
+                    </a>
+                </div>
+            </div>
+
+            <!-- Similac 3 850gr Vainilla -->
+            <div class="ensure-product-card">
+                <div class="product-image" style="display: flex; flex-direction: column; align-items: center; padding: 2rem; background: linear-gradient(180deg, #fef3c7 0%, #fde68a 100%);">
+                    <span class="flavor-badge vanilla">🥛 Vainilla</span>
+                    <img src="https://perufarma.com.pe/wp-content/uploads/2023/05/216409.jpg" alt="Similac 3 Vainilla 850gr" style="max-width: 80%; max-height: 180px; object-fit: contain; border-radius: 12px; box-shadow: 0 4px 16px rgba(0,0,0,0.2);">
+                    <span class="size-badge">850gr</span>
+                </div>
+                <div class="product-info">
+                    <h3>Similac 3 Vainilla</h3>
+                    <p class="description">Formato completo para niños en etapa de crecimiento.</p>
+                    <ul class="product-features">
+                        <li>850gr - 34 porciones</li>
+                        <li>12 vitaminas y minerales</li>
+                        <li>DHA para el cerebro</li>
+                        <li>35% más económico</li>
+                    </ul>
+                    <div class="product-price">
+                        <span class="original-price">Antes: S/80.00</span>
+                        <span class="current-price">S/60.00</span>
+                    </div>
+                    <a href="https://wa.me/16319371733?text=Hola%2C%20quiero%20comprar%20Similac%203%20vainilla%20850gr" class="btn-buy" target="_blank">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.434-5.4c2.023-3.113 5.524-5.193 9.548-5.193a9.87 9.87 0 019.548 5.193c.057.218.108.446.148.676a9.87 9.87 0 01-5.32 5.32l-.424.424a2.994 2.994 0 01-2.131.856"/></svg>
+                        Comprar 850gr - S/60
+                    </a>
+                </div>
+            </div>
+
+            <!-- Similac 3 2.1kg Vainilla -->
+            <div class="ensure-product-card">
+                <div class="product-image" style="display: flex; flex-direction: column; align-items: center; padding: 2rem; background: linear-gradient(180deg, #fef3c7 0%, #fde68a 100%);">
+                    <span class="flavor-badge vanilla">🥛 Vainilla</span>
+                    <img src="https://plazavea.vteximg.com.br/arquivos/ids/33838664-418-418/20331715.jpg" alt="Similac 3 Vainilla 2.1kg" style="max-width: 80%; max-height: 180px; object-fit: contain; border-radius: 12px; box-shadow: 0 4px 16px rgba(0,0,0,0.2);">
+                    <span class="size-badge">2.1kg</span>
+                </div>
+                <div class="product-info">
+                    <h3>Similac 3 Vainilla</h3>
+                    <p class="description">El formato más económico para toda la familia.</p>
+                    <ul class="product-features">
+                        <li>2.1kg - 84 porciones</li>
+                        <li>12 vitaminas y minerales</li>
+                        <li>DHA para el cerebro</li>
+                        <li>Mejor precio - AHORRA 60%</li>
+                    </ul>
+                    <div class="product-price">
+                        <span class="original-price">Antes: S/220.00</span>
+                        <span class="current-price">S/160.00</span>
+                    </div>
+                    <a href="https://wa.me/16319371733?text=Hola%2C%20quiero%20comprar%20Similac%203%20vainilla%202.1kg" class="btn-buy" target="_blank">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.434-5.4c2.023-3.113 5.524-5.193 9.548-5.193a9.87 9.87 0 019.548 5.193c.057.218.108.446.148.676a9.87 9.87 0 01-5.32 5.32l-.424.424a2.994 2.994 0 01-2.131.856"/></svg>
+                        Comprar 2.1kg - S/160
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits" id="beneficios">
+        <div class="benefits-container">
+            <div class="section-title">
+                <h2>¿Por Qué Elegir PediaSure?</h2>
+                <p>La elección inteligente para la nutrición de tu hijo</p>
+            </div>
+
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">🧠</div>
+                    <h3>Desarrollo Cerebral</h3>
+                    <p> DHA y ácidos grasos omega-3 para el desarrollo cognitivo óptimo.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">💪</div>
+                    <h3>Crecimiento Saludable</h3>
+                    <p>Proteínas de alta calidad y calcio para huesos fuertes.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">🛡️</div>
+                    <h3>Sistema Inmunológico</h3>
+                    <p>Vitaminas A, C, D, Zinc y Selenio para defensas naturales.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">⚡</div>
+                    <h3>Energía y Vitalidad</h3>
+                    <p>Nutrientes esenciales para que tu niño juega y aprende mejor.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">🎯</div>
+                    <h3>Fórmula Completa</h3>
+                    <p>20+ vitaminas y minerales en cada porción diaria.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">✅</div>
+                    <h3>Ciencia Probada</h3>
+                    <p>Desarrollado con años de investigación cientifica.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contacto">
+        <div class="contact-content">
+            <h2>¡Contáctanos por WhatsApp!</h2>
+            <p>Nuestro equipo de asesores está listo para ayudarte a elegir el mejor producto para tu niño. Responemos rápidamente.</p>
+            <a href="https://wa.me/16319371733" class="whatsapp-button" target="_blank">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.434-5.4c2.023-3.113 5.524-5.193 9.548-5.193a9.87 9.87 0 019.548 5.193c.057.218.108.446.148.676a9.87 9.87 0 01-5.32 5.32l-.424.424a2.994 2.994 0 01-2.131.856"/>
+                </svg>
+                Chatear por WhatsApp
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-main">
+            <!-- Company Info -->
+            <div class="footer-section">
+                <h4>Formolac & Javi SAC</h4>
+                <div class="footer-contact-info">
+                    <p>📍 Av. Principal 123, Lima, Perú</p>
+                    <p>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                        <a href="mailto:formolacjavisac@gmail.com">formolacjavisac@gmail.com</a>
+                    </p>
+                    <p>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                        <a href="tel:+5112345678">(01) 234-5678</a>
+                    </p>
+                    <p>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.434-5.4c2.023-3.113 5.524-5.193 9.548-5.193a9.87 9.87 0 019.548 5.193c.057.218.108.446.148.676a9.87 9.87 0 01-5.32 5.32l-.424.424a2.994 2.994 0 01-2.131.856"/></svg>
+                        <a href="https://wa.me/16319371733">+1 (631) 937-1733</a>
+                    </p>
+                </div>
+                <div class="social-links">
+                    <a href="#" title="Facebook">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                    </a>
+                    <a href="#" title="Instagram">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.5"/></svg>
+                    </a>
+                    <a href="#" title="TikTok">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-section">
+                <h4>Enlaces Rápidos</h4>
+                <ul>
+                    <li><a href="#">🏠 Inicio</a></li>
+                    <li><a href="#productos">📦 Productos</a></li>
+                    <li><a href="#beneficios">✨ Beneficios</a></li>
+                    <li><a href="#contacto">📞 Contacto</a></li>
+                    <li><a href="#">👥 Nosotros</a></li>
+                </ul>
+            </div>
+
+            <!-- Customer Service -->
+            <div class="footer-section">
+                <h4>Atención al Cliente</h4>
+                <ul>
+                    <li><a href="#">🚚 Política de Envíos</a></li>
+                    <li><a href="#">🔄 Cambios y Devoluciones</a></li>
+                    <li><a href="#">💳 Métodos de Pago</a></li>
+                    <li><a href="#">❓ Preguntas Frecuentes</a></li>
+                    <li><a href="#" class="libro-reclamaciones">📝 Libro de Reclamaciones</a></li>
+                </ul>
+            </div>
+
+            <!-- Delivery Info -->
+            <div class="footer-section">
+                <h4>Envíos y Entregas</h4>
+                <div class="delivery-info">
+                    <span class="delivery-icon">🚚</span>
+                    <div class="delivery-text">
+                        <strong>Envío Gratis</strong>
+                        En pedidos mayores a S/150
+                    </div>
+                </div>
+                <div class="delivery-info">
+                    <span class="delivery-icon">⚡</span>
+                    <div class="delivery-text">
+                        <strong>Entrega Rápida</strong>
+                        24-48 horas en Lima
+                    </div>
+                </div>
+                <div class="delivery-info">
+                    <span class="delivery-icon">📦</span>
+                    <div class="delivery-text">
+                        <strong>A todo el Perú</strong>
+                        Envíos nacionales
+                    </div>
+                </div>
+                <div class="payment-methods">
+                    <span class="payment-icon">💵 Efectivo</span>
+                    <span class="payment-icon">💳 Visa</span>
+                    <span class="payment-icon">💳 Mastercard</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-copyright">
+                © 2026 Formolac & Javi SAC. Todos los derechos reservados.
+            </div>
+            <div class="footer-legal">
+                <a href="#">🔒 Política de Privacidad</a>
+                <a href="#">📋 Términos y Condiciones</a>
+                <a href="#">📝 Libro de Reclamaciones</a>
+            </div>
+        </div>
+
+        <div class="certifications">
+            <div class="certification-badge">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
+                Productos 100% Originales
+            </div>
+            <div class="certification-badge">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/></svg>
+                Distribuidores Autorizados
+            </div>
+            <div class="certification-badge">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                Compra Segura
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
